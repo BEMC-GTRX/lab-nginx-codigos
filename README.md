@@ -1,15 +1,17 @@
 # Laboratorios de nginx para principiantes
 
-Serie de laboratorios prácticos de **LocalTechLab502** para aprender, paso a paso,
-cómo funciona un servidor web con **nginx** en Linux: desde instalarlo hasta
-diagnosticar y reparar una avería como lo haría un técnico de soporte.
+Laboratorios de **LocalTechLab502** para interpretar respuestas HTTP y diagnosticar
+servicios web con **nginx** en Linux. El recorrido conecta la instalación del servidor
+con ejercicios de **curl** y la resolución de un `502 Bad Gateway`, siguiendo la
+petición hasta el servicio de la aplicación.
 
-- **Para quién:** personas que empiezan con Linux, redes o administración de
-  sistemas. No hace falta experiencia previa: cada comando se explica.
+- **Para quién:** personas que se inician en Linux, redes o administración de
+  sistemas, con explicaciones de cada comando y comprobaciones del resultado.
 - **Dónde:** en tu propio equipo, con **Parrot OS, Debian** o una distribución
-  derivada. Todo funciona en local (`localhost`); nada queda publicado en internet.
-- **Cómo:** cada parte tiene un vídeo y, en este repositorio, scripts que montan
-  el laboratorio, lo comprueban y lo desinstalan.
+  derivada. Los sitios del laboratorio escuchan en `127.0.0.1`; consulta
+  [Detalles técnicos](#detalles-técnicos) si ya tienes otros sitios de nginx activos.
+- **Cómo:** una serie en vídeo acompañada de guías y scripts para instalar,
+  practicar, verificar y desinstalar cada laboratorio.
 
 ## La ruta: tres partes
 

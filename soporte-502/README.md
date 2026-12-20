@@ -81,6 +81,8 @@ Avería preparada.
 
 Un usuario llama a soporte: «la web http://localhost:8081/ no carga, me sale un error».
 Tu trabajo: averiguar qué pasa y dejarla funcionando otra vez.
+
+Para comprobar el estado en cualquier momento: ./verificar.sh
 ```
 
 `romper.sh` no dice qué ha roto: encontrarlo es el ejercicio. Si recargas el
@@ -222,7 +224,7 @@ Otros errores de la misma familia que te encontrarás en soporte:
 
 ## Solución de problemas
 
-**«ERROR: el puerto 8081 (u 8001) ya está en uso por otro programa»**
+**«ERROR: el puerto 8081 ya está en uso por otro programa»** (o el mismo mensaje con el 8001)
 Otro programa, como el proxy de Burp Suite, usa ese puerto. El mensaje muestra cuál
 es; ciérralo y vuelve a ejecutar `./instalar.sh`.
 
